@@ -4,8 +4,8 @@
 // @version      1.9
 // @description  Adds a Remove button to each video on the YouTube Watch Later page so you can quickly clean up old videos without going into the submenu
 // @author       Jason Novak
-// @downloadURL  https://github.com/jasonnovak/youtube-watchlist-remove-button/raw/master/youtube-watchlist-remove-button.user.js
-// @updateURL	 https://github.com/jasonnovak/youtube-watchlist-remove-button/raw/master/youtube-watchlist-remove-button.user.js
+// @downloadURL  https://github.com/jasonnovak/youtube-watchlist-remove-button/raw/refs/heads/main/youtube-watchlist-remove-button.user.js
+// @updateURL	 https://github.com/jasonnovak/youtube-watchlist-remove-button/raw/refs/heads/main/youtube-watchlist-remove-button.user.js
 // @match        https://www.youtube.com/*
 // @grant        none
 // ==/UserScript==
